@@ -1,0 +1,18 @@
+/* --- GLOBAL STYLES (REQUIRED FIX) --- */
+
+/* 1. Font Awesome: This MUST be imported here for all icons in your application to display correctly. */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+
+/* 2. Basic HTML/Body Reset to ensure the app takes full height and removes default margins */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #6e6e6e; /* Matches component's dark primary color */
+}
+
+/* 3. Global Text Selection Color for better dark mode experience (optional but good practice) */
+::selection {
+    background-color: #FF5722; /* --color-orange-accent */
+    color: rgb(117, 117, 117);
+}
